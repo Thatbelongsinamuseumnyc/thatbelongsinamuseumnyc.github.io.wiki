@@ -1,5 +1,10 @@
 ## List of potential venues for the night 
 
+### Muchmore bar
+
+http://muchmoresnyc.com/
+
+
 ### Over the Eight
 
 Venue in Williamsburg (http://www.overtheeight.com/)
